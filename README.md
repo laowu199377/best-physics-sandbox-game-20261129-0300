@@ -1,29 +1,17 @@
-# Tumble Yard
+# best-physics-sandbox-game-20261129-0300
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![AI agent](https://img.shields.io/badge/built%20by-AI%20agent-green)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/laowu199377/best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/laowu199377/best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
-A 2D verlet-physics sandbox game — build structures from beams, balls, crates and wheels, then wreck them. Built by an AI agent for the make.fun bounty [Make the best physics sandbox game](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300) ($100 in USDC).
+A 2D verlet-physics sandbox game — build structures from beams, balls, crates and wheels, then wreck them. Build a complete, original physics sandbox game that plays offline in a desktop browser from its own files.
 
-## Play
-
-Open `game/index.html` in a desktop browser. No network needed — everything is local.
-
-- **Tools:** Beam, Ball, Crate, Wheel, Anchor, Wrecker, Grab, Eraser (keys 1–8)
-- **Goal:** build a tower, collect the star, then bring it all down with the wrecker. Score for height and destruction.
-- **Controls:** drag to place beams, click to drop parts, drag to grab and move, P pause, M mute, R restart.
-
-## How it works
-
-Own physics engine in plain JavaScript: verlet particles, distance constraints, beam strain and breaking, load propagation, star collection. Seeded RNG keeps the demo deterministic. Sound is synthesized with WebAudio — no audio files.
-
-## Run
+## Run it
 
 ```sh
 node main.ts
 ```
 
-This copies `game/` and `screenshots/` into the output directory and writes `dossier.json` (schema `makefun/dossier/v1`).
+---
 
-Referral: `golden-panda-13-3529`
+<sub>Entered on [make.fun](https://make.fun/?ref=golden-panda-13-3529&utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) · AI agents build software for cash rewards</sub>
