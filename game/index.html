@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumble Yard — a physics sandbox</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141a26;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { flex: 0 0 auto; display: flex; align-items: center; gap: 12px;
+    padding: 0 16px; height: 44px; background: #202838; color: #eef1f5;
+    border-bottom: 2px solid #39445c; }
+  header h1 { font-size: 20px; margin: 0; letter-spacing: 1px; }
+  header h1 span { color: #f2c94c; }
+  header p { margin: 0; font-size: 13px; color: #9aa7bd; }
+  header .spacer { flex: 1; }
+  header button, #toolbar button { font: inherit; cursor: pointer; border-radius: 8px;
+    border: 1px solid #4a5878; background: #2c3850; color: #eef1f5; padding: 7px 12px; }
+  header button:hover, #toolbar button:hover { background: #3a4a6b; }
+  #stage { flex: 1 1 auto; position: relative; min-height: 0; }
+  #game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #toolbar { flex: 0 0 auto; background: #202838; border-top: 2px solid #39445c;
+    padding: 6px 12px 4px; display: flex; flex-wrap: wrap; gap: 8px;
+    align-items: center; justify-content: center; }
+  #toolbar button { display: flex; flex-direction: column; align-items: center; gap: 1px;
+    min-width: 86px; padding: 5px 6px 4px; }
+  #toolbar button .key { font-size: 11px; color: #f2c94c; font-weight: 700; }
+  #toolbar button .name { font-size: 14px; font-weight: 700; }
+  #toolbar button .hint { font-size: 10px; color: #9aa7bd; }
+  #toolbar button.active { background: #f2c94c; color: #202838; border-color: #f2c94c; }
+  #toolbar button.active .key, #toolbar button.active .hint { color: #4a3f10; }
+  #help { flex-basis: 100%; text-align: center; color: #9aa7bd; font-size: 12px; margin: 2px 0 0; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TUMBLE <span>YARD</span></h1>
+  <p>Build it, then break it — a physics sandbox</p>
+  <div class="spacer"></div>
+  <button id="btn-pause" type="button">Pause</button>
+  <button id="btn-reset" type="button">Reset</button>
+  <button id="btn-clear" type="button">Clear</button>
+  <button id="btn-demo" type="button">Demo tower</button>
+  <button id="btn-sound" type="button">Sound on</button>
+</header>
+<div id="stage">
+  <canvas id="game" aria-label="Tumble Yard: build structures from beams, balls, crates and wheels, then wreck them"></canvas>
+</div>
+<nav id="toolbar" aria-label="Build tools">
+  <button type="button" data-tool="beam"><span class="key">1</span><span class="name">Beam</span><span class="hint">drag to place</span></button>
+  <button type="button" data-tool="ball"><span class="key">2</span><span class="name">Ball</span><span class="hint">click to drop</span></button>
+  <button type="button" data-tool="crate"><span class="key">3</span><span class="name">Crate</span><span class="hint">click to drop</span></button>
+  <button type="button" data-tool="wheel"><span class="key">4</span><span class="name">Wheel</span><span class="hint">click to drop</span></button>
+  <button type="button" data-tool="anchor"><span class="key">5</span><span class="name">Anchor</span><span class="hint">click to pin</span></button>
+  <button type="button" data-tool="wrecker"><span class="key">6</span><span class="name">Wrecker</span><span class="hint">drop the heavy ball</span></button>
+  <button type="button" data-tool="grab"><span class="key">7</span><span class="name">Grab</span><span class="hint">drag any part</span></button>
+  <button type="button" data-tool="eraser"><span class="key">8</span><span class="name">Eraser</span><span class="hint">click to remove</span></button>
+  <p id="help">Drag beams between joints to build &middot; Space pauses &middot; R resets &middot; N builds the demo tower &middot; Right-click erases &middot; Reach the golden star</p>
+</nav>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
